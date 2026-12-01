@@ -2,7 +2,7 @@
 
 Connect Antigravity to your [SquaredUp](https://squaredup.com) organization in the US region. Your agent can explore and read dashboards, query data streams and the knowledge graph, work with KPIs, and manage workspaces, integrations, alerting, notification channels, permissions, scheduled reports, and users.
 
-If your organization is hosted in the EU region, install `squaredup-eu` instead.
+If your organization is hosted in another region, install the matching plugin instead: `squaredup-us` (US), `squaredup-eu` (EU) or `squaredup-au` (AU).
 
 ## Before you start
 

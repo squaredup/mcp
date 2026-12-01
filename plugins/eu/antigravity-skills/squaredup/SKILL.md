@@ -11,4 +11,4 @@ The SquaredUp MCP server serves its own skills, which give the steps and the rul
 2. Read the skill that covers the task by calling `get_skill` with its name in `names`.
 3. When a tool description tells you to read a skill, read it before you call the tool.
 
-There is one SquaredUp MCP server for each region. If both the `squaredup-us` and `squaredup-eu` plugins are installed, ask the user which one to use, and use only that server for the task.
+There is one SquaredUp MCP server for each region. If more than one SquaredUp plugin is installed (`squaredup-us`, `squaredup-eu`, `squaredup-au`), ask the user which one to use, and use only that server for the task.
